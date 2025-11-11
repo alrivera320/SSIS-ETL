@@ -1,0 +1,1010 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/9/2025 9:24:14 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-QCJG1HJ"
+  DTS:CreatorName="DESKTOP-QCJG1HJ\Al Rivera"
+  DTS:DTSID="{E21D6DFA-5AC0-492D-BE6B-5DE2CC710871}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1008.3"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package1"
+  DTS:PackageType="5"
+  DTS:VersionBuild="40"
+  DTS:VersionGUID="{B6502ED5-14AB-4028-AF0C-E4E08C21B5A9}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[CD01]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{E3D46C29-7703-4B77-A0F5-CB93F7BE5A2A}"
+      DTS:ObjectName="CD01">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=CD01;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD01]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{1D05E85F-2927-49D4-BA19-9B47F61B0F95}"
+      DTS:ObjectName="MD01">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD01;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD02]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{05C8E066-B704-446B-A72C-F856529F864D}"
+      DTS:ObjectName="MD02">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD02;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD03]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{6515FBD7-6DC8-445C-8144-C5E1950D08DE}"
+      DTS:ObjectName="MD03">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD03;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD04]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{C05D829C-0257-4AE0-B88C-2C9C6F35CEA5}"
+      DTS:ObjectName="MD04">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD04;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD05]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{0634F87D-20DE-48F5-AD6C-FE3C91C62E8E}"
+      DTS:ObjectName="MD05">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD05;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD07]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{22EB333B-879F-444E-B80F-6F799E521803}"
+      DTS:ObjectName="MD07">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD07;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD08]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{B9BD0A9A-C543-4856-BA03-8A257C641323}"
+      DTS:ObjectName="MD08">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD08;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD09]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{10F98940-6C30-4A9C-9093-9DE39B4C795B}"
+      DTS:ObjectName="MD09">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD09;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD10]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{97A0CFB5-A2B6-4350-946D-A19C5FD764BA}"
+      DTS:ObjectName="MD10">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD10;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD11]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{B6259D30-577D-4DD0-9D87-DED5F0B54BB2}"
+      DTS:ObjectName="MD11">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD11;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD12]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{D8868C57-562C-4D89-8DBD-B36FF0ECBDAE}"
+      DTS:ObjectName="MD12">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD12;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD13]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{D3A193B3-B2D7-47E6-ACEA-E52CFD823D9E}"
+      DTS:ObjectName="MD13">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD13;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD14]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{57ECCC6E-985F-4CEF-9543-8644BE44568A}"
+      DTS:ObjectName="MD14">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD14;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD15]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{F23F0388-B0BE-44AD-A934-229D7D0B3D44}"
+      DTS:ObjectName="MD15">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD15;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[MD16]"
+      DTS:CreationName="ODBC"
+      DTS:DTSID="{831B83B1-E2F3-4062-BCCA-0E40EB5405DF}"
+      DTS:ObjectName="MD16">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Dsn=MD16;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{8DA10B71-0B9D-49E9-96C8-D7B912D61E38}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="DSNName">
+      <DTS:VariableValue
+        DTS:DataType="8"
+        xml:space="preserve"></DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\CentralDB"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{4abaef8f-94b0-4aa5-b9c8-d1371260972b}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CentralDB"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{E3D46C29-7703-4B77-A0F5-CB93F7BE5A2A}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS CentralDB;&#xA;&#xA;CREATE DATABASE CentralDB;&#xA;&#xA;USE CentralDB;&#xA;&#xA;&#xA;CREATE TABLE Campaign(&#xA; CampaignId int NOT NULL,&#xA; CampaignName nvarchar(250) NULL,&#xA; CampaignStatusId bigint NULL,&#xA; CampaignPeriod varchar(250) NULL,&#xA; CreatedBy bigint NULL,&#xA; CreatedDate datetime NULL,&#xA; UpdatedBy bigint NULL,&#xA; UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA; MlabPlayerId bigint NOT NULL,&#xA; BrandId bigint NOT NULL,&#xA; Username nvarchar(250) NULL,&#xA; PlayerStatusId bigint NOT NULL,&#xA; FirstName nvarchar(250) NULL,&#xA; LastName nvarchar(250) NULL,&#xA; Gender varchar(50) NULL,&#xA; CurrencyId bigint NOT NULL,&#xA; MarketingChannelId bigint NOT NULL,&#xA; Address nvarchar(2500) NULL,&#xA; City nvarchar(50) NULL,&#xA; PostCode nvarchar(50) NULL,&#xA; County nvarchar(250) NULL,&#xA; CountryId bigint NOT NULL,&#xA; SignupDate datetime NULL,&#xA; SignUpPortalId bigint NOT NULL,&#xA; LanguageId bigint NOT NULL,&#xA; LastLogon datetime NULL,&#xA; RegistrationDate datetime NULL,&#xA; Deposited bit NULL,&#xA; FirstDepositAmount decimal(19, 4) NULL,&#xA; DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA; CampaignPlayerID bigint NOT NULL,&#xA; CampaignId bigint NOT NULL,&#xA; PlayerId bigint NULL,&#xA; Username varchar(250) NULL,&#xA; Fullname nvarchar(501) NULL,&#xA; AgentName nvarchar(2500) NULL,&#xA; AgentId bigint NULL,&#xA; Taggedby nvarchar(250) NULL,&#xA; TaggedDate datetime NULL,&#xA; DepositAttempts int NULL,&#xA; LastDepositDate datetime NULL,&#xA; LastDepositAmount decimal(18, 2) NULL,&#xA; CreatedBy bigint NULL,&#xA; CreatedDate datetime NULL,&#xA; UpdatedBy bigint NULL,&#xA; UpdatedDate datetime NULL,&#xA;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;&#xA;CREATE TABLE CampaignPlayer_Updated(&#xA; CampaignPlayerID bigint NOT NULL,&#xA; CampaignId bigint NOT NULL,&#xA; PlayerId bigint NULL,&#xA; Username varchar(250) NULL,&#xA; Fullname nvarchar(501) NULL,&#xA; AgentName nvarchar(2500) NULL,&#xA; AgentId bigint NULL,&#xA; Taggedby nvarchar(250) NULL,&#xA; TaggedDate datetime NULL,&#xA; DepositAttempts int NULL,&#xA; LastDepositDate datetime NULL,&#xA; LastDepositAmount decimal(18, 2) NULL,&#xA; CreatedBy bigint NULL,&#xA; CreatedDate datetime NULL,&#xA; UpdatedBy bigint NULL,&#xA; UpdatedDate datetime NULL,&#xA; IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;&#xA;CREATE TABLE ETL_Tracker (&#xA;    TableName NVARCHAR(100) PRIMARY KEY,&#xA;    LastLoadTime DATETIME&#xA;);&#xA;&#xA;INSERT INTO ETL_Tracker VALUES ('CampaignPlayer', '1900-01-01');" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria01"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{C413A425-99E5-40E1-B8CB-737775E6FD7C}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria01"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{1D05E85F-2927-49D4-BA19-9B47F61B0F95}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria02"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{19f44014-60ad-44d2-8df2-be4ea0a63702}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria02"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{05C8E066-B704-446B-A72C-F856529F864D}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria03"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{b044cf64-369f-487f-9fd2-326863c8e71d}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria03"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{6515FBD7-6DC8-445C-8144-C5E1950D08DE}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria04"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{90c6da0a-7043-4e28-aa76-7f4722003a5e}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria04"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{C05D829C-0257-4AE0-B88C-2C9C6F35CEA5}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria05"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{c57f8531-8380-4afc-a168-665303cf8f14}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria05"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{0634F87D-20DE-48F5-AD6C-FE3C91C62E8E}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria07"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{e854f90d-ee1a-4b2d-97f4-6c4c57cb30a7}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria07"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{22EB333B-879F-444E-B80F-6F799E521803}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria08"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{1eb84955-640c-48e8-9e4b-c09cf6291fb5}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria08"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{B9BD0A9A-C543-4856-BA03-8A257C641323}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria09"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{4068396e-dd52-4fdc-967b-ef48db857e19}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria09"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{10F98940-6C30-4A9C-9093-9DE39B4C795B}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria10"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{499cd937-463c-4af6-a998-2899ebf5df64}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria10"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{97A0CFB5-A2B6-4350-946D-A19C5FD764BA}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria11"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{7518c732-565d-4ac9-8db8-426745ccbe4f}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria11"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{B6259D30-577D-4DD0-9D87-DED5F0B54BB2}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria12"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{d8b43a73-8679-4837-ba43-0d7f0e33a7db}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria12"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{D8868C57-562C-4D89-8DBD-B36FF0ECBDAE}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria13"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{45a1d1a8-5638-47c0-aa6f-e67ff9faa366}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria13"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{D3A193B3-B2D7-47E6-ACEA-E52CFD823D9E}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria14"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{307d22cf-b242-47aa-98fb-9404c56ed24b}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria14"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{57ECCC6E-985F-4CEF-9543-8644BE44568A}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria15"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{88f07539-bfbf-480f-b64d-a8602a0c8e36}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria15"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{F23F0388-B0BE-44AD-A934-229D7D0B3D44}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateDBMaria16"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{73aef9fe-9613-4265-814d-fa65eadb7777}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateDBMaria16"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{831B83B1-E2F3-4062-BCCA-0E40EB5405DF}"
+          SQLTask:SqlStatementSource="DROP DATABASE IF EXISTS PlayerManagement;&#xA;&#xA;CREATE DATABASE PlayerManagement;&#xA;&#xA;USE PlayerManagement;&#xA;&#xA;CREATE TABLE Campaign(&#xA;&#x9;CampaignId int NOT NULL,&#xA;&#x9;CampaignName nvarchar(250) NULL,&#xA;&#x9;CampaignStatusId bigint NULL,&#xA;&#x9;CampaignPeriod varchar(250) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE PLayer(&#xA;&#x9;MlabPlayerId bigint NOT NULL,&#xA;&#x9;BrandId bigint NOT NULL,&#xA;&#x9;Username nvarchar(250) NULL,&#xA;&#x9;PlayerStatusId bigint NOT NULL,&#xA;&#x9;FirstName nvarchar(250) NULL,&#xA;&#x9;LastName nvarchar(250) NULL,&#xA;&#x9;Gender varchar(50) NULL,&#xA;&#x9;CurrencyId bigint NOT NULL,&#xA;&#x9;MarketingChannelId bigint NOT NULL,&#xA;&#x9;Address nvarchar(2500) NULL,&#xA;&#x9;City nvarchar(50) NULL,&#xA;&#x9;PostCode nvarchar(50) NULL,&#xA;&#x9;County nvarchar(250) NULL,&#xA;&#x9;CountryId bigint NOT NULL,&#xA;&#x9;SignupDate datetime NULL,&#xA;&#x9;SignUpPortalId bigint NOT NULL,&#xA;&#x9;LanguageId bigint NOT NULL,&#xA;&#x9;LastLogon datetime NULL,&#xA;&#x9;RegistrationDate datetime NULL,&#xA;&#x9;Deposited bit NULL,&#xA;&#x9;FirstDepositAmount decimal(19, 4) NULL,&#xA;&#x9;DateOfFirstDeposit datetime NULL&#xA;);&#xA;&#xA;CREATE TABLE CampaignPlayer(&#xA;&#x9;CampaignPlayerID bigint NOT NULL,&#xA;&#x9;CampaignId bigint NOT NULL,&#xA;&#x9;PlayerId bigint NULL,&#xA;&#x9;Username varchar(250) NULL,&#xA;&#x9;Fullname nvarchar(501) NULL,&#xA;&#x9;AgentName nvarchar(2500) NULL,&#xA;&#x9;AgentId bigint NULL,&#xA;&#x9;Taggedby nvarchar(250) NULL,&#xA;&#x9;TaggedDate datetime NULL,&#xA;&#x9;DepositAttempts int NULL,&#xA;&#x9;LastDepositDate datetime NULL,&#xA;&#x9;LastDepositAmount decimal(18, 2) NULL,&#xA;&#x9;CreatedBy bigint NULL,&#xA;&#x9;CreatedDate datetime NULL,&#xA;&#x9;UpdatedBy bigint NULL,&#xA;&#x9;UpdatedDate datetime NULL,&#xA;&#x9;IsDeleted TINYINT(1) NOT NULL DEFAULT 0&#xA;) ;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{B28464F0-B414-4423-9DAA-AB9267B30F31}"
+      DTS:From="Package\CreateDBMaria01"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\CreateDBMaria02" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{A01AEF46-5104-4B0B-9777-E72224EB98F3}"
+      DTS:From="Package\CreateDBMaria02"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\CreateDBMaria03" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 10]"
+      DTS:CreationName=""
+      DTS:DTSID="{6AA0BE14-DC57-4297-A1FE-D9F88F73B935}"
+      DTS:From="Package\CreateDBMaria12"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 10"
+      DTS:To="Package\CreateDBMaria13" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 11]"
+      DTS:CreationName=""
+      DTS:DTSID="{6F74E22A-C00F-46BC-ABCA-78D947FF7DE1}"
+      DTS:From="Package\CreateDBMaria13"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 11"
+      DTS:To="Package\CreateDBMaria14" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 12]"
+      DTS:CreationName=""
+      DTS:DTSID="{733C64B3-1316-4494-AE4F-B25AA8EBC38F}"
+      DTS:From="Package\CreateDBMaria14"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 12"
+      DTS:To="Package\CreateDBMaria15" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 13]"
+      DTS:CreationName=""
+      DTS:DTSID="{3A994BD3-7E5C-4691-9139-E54ADE428585}"
+      DTS:From="Package\CreateDBMaria15"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 13"
+      DTS:To="Package\CreateDBMaria16" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 14]"
+      DTS:CreationName=""
+      DTS:DTSID="{D28A8AC4-88E6-4988-AA56-3BBE50226A4C}"
+      DTS:From="Package\CreateDBMaria16"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 14"
+      DTS:To="Package\CentralDB" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 2]"
+      DTS:CreationName=""
+      DTS:DTSID="{275965BD-6DDA-4D39-BC6D-7B45DC58F123}"
+      DTS:From="Package\CreateDBMaria03"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 2"
+      DTS:To="Package\CreateDBMaria04" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 3]"
+      DTS:CreationName=""
+      DTS:DTSID="{69FD8813-309C-4998-B2C7-80084F381E87}"
+      DTS:From="Package\CreateDBMaria04"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 3"
+      DTS:To="Package\CreateDBMaria05" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 4]"
+      DTS:CreationName=""
+      DTS:DTSID="{F0038A36-AA4B-498D-B9D7-97DCBD01B79D}"
+      DTS:From="Package\CreateDBMaria05"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 4"
+      DTS:To="Package\CreateDBMaria07" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 5]"
+      DTS:CreationName=""
+      DTS:DTSID="{60486F74-B733-4649-A60C-721CD4C806B0}"
+      DTS:From="Package\CreateDBMaria07"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 5"
+      DTS:To="Package\CreateDBMaria08" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 6]"
+      DTS:CreationName=""
+      DTS:DTSID="{48A4418E-8D1D-4BFB-9B7E-D6CF4104C46A}"
+      DTS:From="Package\CreateDBMaria08"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 6"
+      DTS:To="Package\CreateDBMaria09" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 7]"
+      DTS:CreationName=""
+      DTS:DTSID="{1C62DF48-EF71-4608-96D9-4656433BE60C}"
+      DTS:From="Package\CreateDBMaria09"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 7"
+      DTS:To="Package\CreateDBMaria10" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 8]"
+      DTS:CreationName=""
+      DTS:DTSID="{9152739C-6FC7-46E2-A3DE-75B50866DF81}"
+      DTS:From="Package\CreateDBMaria10"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 8"
+      DTS:To="Package\CreateDBMaria11" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 9]"
+      DTS:CreationName=""
+      DTS:DTSID="{1E58E2B0-3D76-4BDF-A939-9F16A1F4BB23}"
+      DTS:From="Package\CreateDBMaria11"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 9"
+      DTS:To="Package\CreateDBMaria12" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="130,42"
+          Id="Package\CentralDB"
+          TopLeft="319.25,430.75" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria01"
+          TopLeft="82.1818181818182,65.8181818181818" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria02"
+          TopLeft="74.454545454545,130.818181818182" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria03"
+          TopLeft="72,201.181818181818" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria04"
+          TopLeft="75.909090909091,267.363636363636" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria05"
+          TopLeft="75.7045454545453,346.613636363636" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria07"
+          TopLeft="300.972222222222,350.464646464646" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria08"
+          TopLeft="293.454545454546,278.464646464646" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria09"
+          TopLeft="287.727272727273,210.782828282828" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria10"
+          TopLeft="292.568181818182,142.123737373737" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria11"
+          TopLeft="297.090909090909,67.237373737374" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria12"
+          TopLeft="517.931818181816,70.782828282828" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria13"
+          TopLeft="516.949494949495,151.111111111111" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria14"
+          TopLeft="515.181818181818,222.20202020202" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria15"
+          TopLeft="511.227272727273,292.179292929293" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\CreateDBMaria16"
+          TopLeft="510.068181818182,360.065656565656" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="161.818181818182,107.818181818182">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,23"
+              Start="0,0"
+              End="0,15.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="156.727272727272,172.818181818182">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,28.3636363636364"
+              Start="0,0"
+              End="0,20.8636363636364">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,20.8636363636364" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 10]"
+          TopLeft="600.940656565655,112.782828282828">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,38.328282828283"
+              Start="0,0"
+              End="0,30.828282828283">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,30.828282828283" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 11]"
+          TopLeft="599.565656565657,193.111111111111">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,29.090909090909"
+              Start="0,0"
+              End="0,21.590909090909">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.590909090909" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 12]"
+          TopLeft="596.704545454546,264.20202020202">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,27.977272727273"
+              Start="0,0"
+              End="0,20.477272727273">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,20.477272727273" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 13]"
+          TopLeft="594.147727272728,334.179292929293">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,25.886363636363"
+              Start="0,0"
+              End="0,18.386363636363">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.386363636363" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 14]"
+          TopLeft="593.568181818182,402.065656565656">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-209.318181818182,28.684343434344"
+              Start="0,0"
+              End="-209.318181818182,21.184343434344">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,10.342171717172" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,10.342171717172"
+                    Point2="0,14.342171717172"
+                    Point3="-4,14.342171717172" />
+                  <mssgle:LineSegment
+                    End="-205.318181818182,14.342171717172" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-205.318181818182,14.342171717172"
+                    Point2="-209.318181818182,14.342171717172"
+                    Point3="-209.318181818182,18.342171717172" />
+                  <mssgle:LineSegment
+                    End="-209.318181818182,21.184343434344" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 2]"
+          TopLeft="157.454545454545,243.181818181818">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,24.1818181818182"
+              Start="0,0"
+              End="0,16.6818181818182">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16.6818181818182" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 3]"
+          TopLeft="159.306818181818,309.363636363636">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,37.2499999999997"
+              Start="0,0"
+              End="0,29.7499999999997">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,29.7499999999997" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 4]"
+          TopLeft="242.704545454545,369.539141414141">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="58.2676767676767,0"
+              Start="0,0"
+              End="50.7676767676767,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="50.7676767676767,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 5]"
+          TopLeft="380.713383838384,350.464646464646">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,-30"
+              Start="0,0"
+              End="0,-22.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-22.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 6]"
+          TopLeft="374.090909090909,278.464646464646">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,-25.681818181818"
+              Start="0,0"
+              End="0,-18.181818181818">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-18.181818181818" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 7]"
+          TopLeft="373.647727272727,210.782828282828">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,-26.659090909091"
+              Start="0,0"
+              End="0,-19.159090909091">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-19.159090909091" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 8]"
+          TopLeft="378.329545454545,142.123737373737">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,-32.886363636363"
+              Start="0,0"
+              End="0,-25.386363636363">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-25.386363636363" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 9]"
+          TopLeft="464.090909090909,90.010101010101">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="53.8409090909074,0"
+              Start="0,0"
+              End="46.3409090909074,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="46.3409090909074,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
